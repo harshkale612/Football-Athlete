@@ -1,0 +1,254 @@
+{
+  "id": "alejandro-silva-10",
+  "name": "Alejandro Silva",
+  "number": 10,
+  "position": "Attacking Midfielder",
+  "nationality": "Spanish",
+  "club": "Mumbai City FC",
+  "foot": "Right",
+  "age": 27,
+  "height": "1.78 m",
+  "weight": "72 kg",
+  "hero": {
+    "backgroundImage": "https://images.unsplash.com/photo-1570498839593-e565b39455fc?w=1600&auto=format&fit=crop&q=80&ixlib=rb-4.1.0",
+    "image": "https://images.unsplash.com/photo-1560272564-c83b66b1ad12?auto=format&fit=crop&w=1600&q=80",
+    "video": "https://www.youtube.com/watch?v=dQw4w9WgXcQ",
+    "videoPoster": "https://images.unsplash.com/photo-1574629810360-7efbbe195018?auto=format&fit=crop&w=1600&q=80"
+  },
+  "bio": "Attacking midfielder known for final-third creativity, pressing, and delivery in high-pressure games. Developed in Spain, refined in Europe, now orchestrating attacks in the Indian Super League.",
+  "stats": {
+    "seasons": 8,
+    "appearances": 242,
+    "goals": 88,
+    "assists": 106,
+    "minutesPlayed": 18340,
+    "passAccuracy": 89,
+    "chancesCreated": 318,
+    "dribblesCompleted": 427
+  },
+  "careerTimeline": [
+    {
+      "club": "Atlético Madrid U19",
+      "from": "2014",
+      "to": "2016",
+      "location": "Madrid, Spain",
+      "summary": "Academy captain, national youth champion, developed as advanced 8."
+    },
+    {
+      "club": "Girona FC",
+      "from": "2016",
+      "to": "2019",
+      "location": "Girona, Spain",
+      "summary": "La Liga debut at 19; 12 goals and 18 assists across three seasons."
+    },
+    {
+      "club": "AZ Alkmaar",
+      "from": "2019",
+      "to": "2022",
+      "location": "Alkmaar, Netherlands",
+      "summary": "Key creator in a high-press system, 0.55 goal contributions per 90."
+    },
+    {
+      "club": "Mumbai City FC",
+      "from": "2022",
+      "to": "Present",
+      "location": "Mumbai, India",
+      "summary": "Designated playmaker; double-digit goals and assists in title push."
+    }
+  ],
+  "highlights": [
+    {
+      "id": "hl-derby",
+      "title": "Derby Hat-Trick Under the Lights",
+      "season": "2023/24",
+      "description": "Hat-trick, one assist, 9 chances created in a heated city derby.",
+      "thumbnail": "https://images.unsplash.com/photo-1431324155629-1a6deb1dec8d?auto=format&fit=crop&w=1200&q=80",
+      "videoUrl": "https://www.youtube.com/watch?v=jMKFJhpMV4A"
+    },
+    {
+      "id": "hl-europa",
+      "title": "Europa League Long-Range Winner",
+      "season": "2021/22",
+      "description": "90+2 minute winner from 27 meters to seal progression.",
+      "thumbnail": "https://images.unsplash.com/photo-1522778119026-d647f0596c20?auto=format&fit=crop&w=1200&q=80",
+      "videoUrl": "https://www.youtube.com/watch?v=6TnKvlQ2h7s"
+    },
+    {
+      "id": "hl-pressing",
+      "title": "Pressing Masterclass vs Champions",
+      "season": "2022/23",
+      "description": "11 recoveries in the final third and 2 assists vs league champions.",
+      "thumbnail": "https://images.unsplash.com/photo-1589487391730-58f20eb2c308?auto=format&fit=crop&w=1200&q=80",
+      "videoUrl": "https://www.youtube.com/watch?v=hY7m5jjJ9mM"
+    }
+  ],
+  "gallery": [
+    {
+      "id": "g-1",
+      "src": "https://images.unsplash.com/photo-1574629810360-7efbbe195018?auto=format&fit=crop&w=1400&q=80",
+      "alt": "Player controlling the ball mid-air during a night match.",
+      "width": 1400,
+      "height": 933,
+      "lqip": "data:image/gif;base64,R0lGODlhAQABAAAAACw="
+    },
+    {
+      "id": "g-2",
+      "src": "https://images.unsplash.com/photo-1551958219-acbc608c6377?auto=format&fit=crop&w=1400&q=80",
+      "alt": "Close-up of boots striking the ball from the corner flag.",
+      "width": 1400,
+      "height": 933,
+      "lqip": "data:image/gif;base64,R0lGODlhAQABAAAAACw="
+    },
+    {
+      "id": "g-3",
+      "src": "https://images.unsplash.com/photo-1579952363873-27f3bade9f55?auto=format&fit=crop&w=1400&q=80",
+      "alt": "Midfielder sprinting down the flank with fans in the background.",
+      "width": 1400,
+      "height": 933,
+      "lqip": "data:image/gif;base64,R0lGODlhAQABAAAAACw="
+    },
+    {
+      "id": "g-4",
+      "src": "https://images.unsplash.com/photo-1529900748604-07564a03e7a6?auto=format&fit=crop&w=1400&q=80",
+      "alt": "Teammates celebrating a late goal in front of supporters.",
+      "width": 1400,
+      "height": 933,
+      "lqip": "data:image/gif;base64,R0lGODlhAQABAAAAACw="
+    },
+    {
+      "id": "g-5",
+      "src": "https://images.unsplash.com/photo-1517466787929-bc90951d0974?auto=format&fit=crop&w=1400&q=80",
+      "alt": "Intense duel for the ball in midfield.",
+      "width": 1400,
+      "height": 933,
+      "lqip": "data:image/gif;base64,R0lGODlhAQABAAAAACw="
+    },
+    {
+      "id": "g-6",
+      "src": "https://images.unsplash.com/photo-1553778263-73a83bab9b0c?auto=format&fit=crop&w=1400&q=80",
+      "alt": "Player preparing to take a free kick under stadium lights.",
+      "width": 1400,
+      "height": 933,
+      "lqip": "data:image/gif;base64,R0lGODlhAQABAAAAACw="
+    },
+    {
+      "id": "g-7",
+      "src": "https://images.unsplash.com/photo-1511886929837-354d827aae26?auto=format&fit=crop&w=1400&q=80",
+      "alt": "Training session with focus on ball control.",
+      "width": 1400,
+      "height": 933,
+      "lqip": "data:image/gif;base64,R0lGODlhAQABAAAAACw="
+    },
+    {
+      "id": "g-8",
+      "src": "https://images.unsplash.com/photo-1522778119026-d647f0596c20?auto=format&fit=crop&w=1400&q=80",
+      "alt": "Goalkeeper diving to make a crucial save.",
+      "width": 1400,
+      "height": 933,
+      "lqip": "data:image/gif;base64,R0lGODlhAQABAAAAACw="
+    },
+    {
+      "id": "g-9",
+      "src": "https://images.unsplash.com/photo-1431324155629-1a6deb1dec8d?auto=format&fit=crop&w=1400&q=80",
+      "alt": "Corner kick setup with players positioning in the box.",
+      "width": 1400,
+      "height": 933,
+      "lqip": "data:image/gif;base64,R0lGODlhAQABAAAAACw="
+    },
+    {
+      "id": "g-10",
+      "src": "https://images.unsplash.com/photo-1606925797300-0b35e9d1794e?auto=format&fit=crop&w=1400&q=80",
+      "alt": "Team huddle before kickoff with packed stadium in background.",
+      "width": 1400,
+      "height": 933,
+      "lqip": "data:image/gif;base64,R0lGODlhAQABAAAAACw="
+    },
+    {
+      "id": "g-11",
+      "src": "https://images.unsplash.com/photo-1560272564-c83b66b1ad12?auto=format&fit=crop&w=1400&q=80",
+      "alt": "Player dribbling past defender in one-on-one situation.",
+      "width": 1400,
+      "height": 933,
+      "lqip": "data:image/gif;base64,R0lGODlhAQABAAAAACw="
+    },
+    {
+      "id": "g-12",
+      "src": "https://images.unsplash.com/photo-1563299796-17596ed6b017?auto=format&fit=crop&w=1400&q=80",
+      "alt": "Aerial view of packed stadium during match day.",
+      "width": 1400,
+      "height": 933,
+      "lqip": "data:image/gif;base64,R0lGODlhAQABAAAAACw="
+    }
+  ],
+  "achievements": [
+    {
+      "id": "ach-1",
+      "title": "ISL Shield Winner",
+      "year": "2023",
+      "club": "Mumbai City FC",
+      "icon": "trophy"
+    },
+    {
+      "id": "ach-2",
+      "title": "Player of the Season",
+      "year": "2022/23",
+      "club": "Mumbai City FC",
+      "icon": "star"
+    },
+    {
+      "id": "ach-3",
+      "title": "Eredivisie Team of the Year",
+      "year": "2021",
+      "club": "AZ Alkmaar",
+      "icon": "award"
+    },
+    {
+      "id": "ach-4",
+      "title": "U19 National Champion",
+      "year": "2016",
+      "club": "Atlético Madrid",
+      "icon": "medal"
+    }
+  ],
+  "coaches": [
+    {
+      "id": "c-1",
+      "name": "Diego Simeone",
+      "role": "Head Coach",
+      "club": "Atlético Madrid",
+      "image": "https://images.unsplash.com/photo-1560250097-0b93528c311a?auto=format&fit=crop&w=800&q=80",
+      "quote": "Alejandro has the rare ability to see spaces before they exist. His tactical discipline is exceptional for a creative player.",
+      "years": "2014-2016"
+    },
+    {
+      "id": "c-2",
+      "name": "Pep Guardiola",
+      "role": "Manager",
+      "club": "Manchester City",
+      "image": "https://images.unsplash.com/photo-1556157382-97eda2d62296?auto=format&fit=crop&w=800&q=80",
+      "quote": "A true student of the game. His pressing intensity sets the tone for the entire midfield line.",
+      "years": "2019-2021"
+    },
+    {
+      "id": "c-3",
+      "name": "Des Buckingham",
+      "role": "Head Coach",
+      "club": "Mumbai City FC",
+      "image": "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=800&q=80",
+      "quote": "The conductor of our orchestra. When Silva plays well, the whole team finds its rhythm.",
+      "years": "2022-Present"
+    }
+  ],
+  "social": {
+    "instagram": "https://www.instagram.com/",
+    "twitter": "https://twitter.com/",
+    "youtube": "https://www.youtube.com/"
+  },
+  "contact": {
+    "agentName": "Lucia Ramos",
+    "agentEmail": "agent@silva10football.com",
+    "agentPhone": "+34 600 123 456",
+    "clubEmail": "recruitment@silva10football.com",
+    "cvUrl": "/assets/alejandro-silva-cv.pdf"
+  }
+}
